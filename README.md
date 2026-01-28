@@ -1,8 +1,10 @@
 # AI Conversation & Sales Intelligence Platform
 
+![AI CRM Dashboard](docs/assets/ai-crm.gif)
+
 An AI-powered CRM system that analyzes customer conversations, provides real-time agent assistance, and delivers sales intelligence.
 
-## 🚀 Features
+## Features
 
 ### Core Modules
 - **AI Conversation Intelligence**: Real-time intent detection, sentiment analysis
@@ -16,14 +18,14 @@ An AI-powered CRM system that analyzes customer conversations, provides real-tim
 - **Database**: MongoDB + Redis + ChromaDB
 - **AI Models**: Ollama (local LLMs) + HuggingFace
 
-## 📦 Prerequisites
+## Prerequisites
 
 - Node.js 20+
 - Python 3.10+
 - Docker Desktop
 - Ollama
 
-## 🛠️ Quick Setup
+## Quick Setup
 
 ```bash
 # 1. Install Ollama and pull models
@@ -52,14 +54,14 @@ npm install
 npm run dev
 ```
 
-## 🌐 Access
+## Access
 
 - Frontend: http://localhost:5173
 - Backend API: http://localhost:5000
 - AI Service: http://localhost:8000
 - Ollama: http://localhost:11434
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ai-conversation/
@@ -70,6 +72,6 @@ ai-conversation/
 └── README.md
 ```
 
-## 📝 License
+## License
 
 MIT
